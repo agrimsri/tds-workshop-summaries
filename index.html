@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TDS Weekend Workshops — Session Summaries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1116;--panel:#161b22;--line:#2a313c;--fg:#e6e8eb;--mut:#9aa4b2;
+--teach:#5b8def;--mix:#9b7bea;--demo:#e8a33d;--qa:#3fb68b;--none:#59616d}
+@media (prefers-color-scheme: light){:root{--bg:#f7f6f2;--panel:#fff;--line:#e3e0d8;--fg:#1d2026;--mut:#5f6672;--none:#a3a9b2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:56px 22px 80px}
+.eyebrow{color:var(--mut);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,6vw,56px);line-height:1.05;margin:10px 0 16px}
+.lede{font-size:19px;color:var(--mut);max-width:44em;margin:0}
+.lede b{color:var(--fg)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:36px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1}
+.stat .l{color:var(--mut);font-size:13px;margin-top:8px}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;margin:48px 0 14px}
+.tl{display:flex;flex-wrap:wrap;gap:8px}
+.dot{flex:1 1 54px;min-width:54px;padding:8px 10px;border-radius:10px;color:#fff;text-decoration:none;font-size:12px;line-height:1.3;transition:transform .15s}
+.dot b{display:block;opacity:.8;font-weight:500}
+.dot:hover{transform:translateY(-2px)}
+.dot.k-none{background:transparent;color:var(--mut);border:1px dashed var(--none)}
+.k-teach{--k:var(--teach)}.k-mix{--k:var(--mix)}.k-demo{--k:var(--demo)}.k-qa{--k:var(--qa)}.k-none{--k:var(--none)}
+.dot:not(.k-none){background:var(--k)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;color:var(--mut);font-size:13px;margin-top:12px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--k);margin-right:6px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filters button{font:inherit;font-size:14px;background:var(--panel);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
+.filters button[aria-pressed=true]{color:var(--fg);border-color:var(--fg)}
+.s{display:grid;grid-template-columns:92px 1fr;gap:22px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--k);border-radius:14px;padding:22px 24px;margin-bottom:14px;scroll-margin-top:20px}
+.s.muted{opacity:.62}
+.when{display:flex;flex-direction:column}
+.dow{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.dm{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.1}
+.tm{color:var(--mut);font-size:13px;margin-top:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.badge{background:var(--k);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+.k-none .badge{background:transparent;color:var(--mut);border:1px dashed var(--none)}
+.ev{color:var(--mut);font-size:13px}
+.s h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;margin:10px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 12px}
+.chips li{font-size:12.5px;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:2px 10px}
+.s p{margin:8px 0 12px}
+.meta{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--mut)}
+.meta a{color:var(--k);text-decoration:none;font-weight:600}
+.meta a:hover{text-decoration:underline}
+details{margin-top:48px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+summary{cursor:pointer;color:var(--fg)}
+@media (max-width:600px){.s{grid-template-columns:1fr;gap:8px}.when{flex-direction:row;gap:10px;align-items:baseline}}
+@media (prefers-reduced-motion:reduce){.dot{transition:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Tools in Data Science · Weekend Workshops</div>
+  <h1>What each session covered</h1>
+  <p class="lede">Saturday 8 PM and Sunday 6 PM sessions from 10 Oct to 6 Dec 2026, summarised from the Google Meet transcripts. Of <b>16</b> sessions on the calendar, <b>8</b> covered new material, <b>2</b> were Q&amp;A or doubt sessions, and <b>6</b> have no transcript.</p>
+
+  <section class="stats" aria-label="Summary figures">
+    <div class="stat"><div class="v">16</div><div class="l">Sessions on calendar</div></div>
+    <div class="stat"><div class="v">10</div><div class="l">With a transcript</div></div>
+    <div class="stat"><div class="v">8</div><div class="l">Covered new material</div></div>
+    <div class="stat"><div class="v">2</div><div class="l">Q&amp;A / doubts only</div></div>
+  </section>
+
+  <h2>Timeline</h2>
+  <nav class="tl" aria-label="Jump to a session"><a class="dot k-teach" href="#d2026-10-10" title="10 Oct: Teaching"><b>Sa</b>10 Oct</a><a class="dot k-none" href="#d2026-10-11" title="11 Oct: Not recorded"><b>Su</b>11 Oct</a><a class="dot k-teach" href="#d2026-10-17" title="17 Oct: Teaching"><b>Sa</b>17 Oct</a><a class="dot k-none" href="#d2026-10-18" title="18 Oct: Not recorded"><b>Su</b>18 Oct</a><a class="dot k-mix" href="#d2026-10-24" title="24 Oct: Teaching + Q&amp;A"><b>Sa</b>24 Oct</a><a class="dot k-none" href="#d2026-10-25" title="25 Oct: Not recorded"><b>Su</b>25 Oct</a><a class="dot k-none" href="#d2026-10-31" title="31 Oct: Not recorded"><b>Sa</b>31 Oct</a><a class="dot k-none" href="#d2026-11-01" title="1 Nov: No transcript"><b>Su</b>1 Nov</a><a class="dot k-demo" href="#d2026-11-07" title="7 Nov: Format demo"><b>Sa</b>7 Nov</a><a class="dot k-qa" href="#d2026-11-14" title="14 Nov: Q&amp;A / doubts"><b>Sa</b>14 Nov</a><a class="dot k-none" href="#d2026-11-15" title="15 Nov: Cancelled"><b>Su</b>15 Nov</a><a class="dot k-teach" href="#d2026-11-21" title="21 Nov: Teaching"><b>Sa</b>21 Nov</a><a class="dot k-teach" href="#d2026-11-22" title="22 Nov: Teaching"><b>Su</b>22 Nov</a><a class="dot k-teach" href="#d2026-11-28" title="28 Nov: Teaching"><b>Sa</b>28 Nov</a><a class="dot k-mix" href="#d2026-11-29" title="29 Nov: Teaching + Q&amp;A"><b>Su</b>29 Nov</a><a class="dot k-qa" href="#d2026-12-06" title="6 Dec: Q&amp;A / doubts"><b>Su</b>6 Dec</a></nav>
+  <div class="legend"><span class="k-teach">Teaching</span><span class="k-mix">Teaching + Q&amp;A</span><span class="k-demo">Format demo</span><span class="k-qa">Q&amp;A / doubts</span><span class="k-none">No transcript</span></div>
+
+  <h2>Session summaries</h2>
+  <div class="filters" role="group" aria-label="Filter sessions">
+    <button data-f="all" aria-pressed="true">All</button>
+    <button data-f="teach" aria-pressed="false">New material</button>
+    <button data-f="qa" aria-pressed="false">Q&amp;A / doubts</button>
+    <button data-f="none" aria-pressed="false">No transcript</button>
+  </div>
+  <div id="list">
+<article class="s k-teach" data-g="teach" id="d2026-10-10">
+  <div class="when"><span class="dow">Sat</span><span class="dm">10 Oct</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching</span><span class="ev">TDS - Boot camp 3</span></div>
+    <h3>Git &amp; GitHub</h3>
+    <ul class="chips"><li>Git basics</li><li>Commits &amp; diffs</li><li>GitHub remotes</li><li>Branches &amp; PRs</li><li>Merge conflicts &amp; rebase</li><li>GitHub Actions</li></ul>
+    <p>Introduced version control with Git: init, status, add, commit (short and long messages), diff and log. Then GitHub: creating a repo, cloning over SSH, pushing, and reading commits, diffs and issues on real open-source repos. Covered branches, pull requests, rebasing and resolving a merge conflict, a few shell aliases, and a GitHub Actions workflow that builds and publishes a Python package.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1rVxOsPPcQTGSAgx100wKcDn7iAlu2aGu/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-none muted" data-g="none" id="d2026-10-11">
+  <div class="when"><span class="dow">Sun</span><span class="dm">11 Oct</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Not recorded</span><span class="ev">TDS - Workshop</span></div>
+    
+    
+    <p>No recording, chat or transcript is attached to this calendar event.</p>
+    <div class="meta"><span>Source: Calendar</span></div>
+  </div>
+</article>
+<article class="s k-teach" data-g="teach" id="d2026-10-17">
+  <div class="when"><span class="dow">Sat</span><span class="dm">17 Oct</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching</span><span class="ev">TDS - Workshop</span></div>
+    <h3>Docker</h3>
+    <ul class="chips"><li>Containers vs VMs</li><li>Docker vs Podman</li><li>Dockerfile &amp; layer caching</li><li>Ports, volumes, limits</li><li>Docker Hub push/pull</li></ul>
+    <p>Hands-on Docker session. Explained containers, Docker vs Podman and image registries, then built a small FastAPI app with uv, wrote a Dockerfile (python slim base, copying requirements first to use layer caching), and ran it with port publishing, memory/CPU limits and a mounted volume. Covered the everyday commands (ps, logs, exec, stop, rm, rmi) and pushed the image to Docker Hub and pulled it back. Opened with a tip to script all GA solutions on separate ports.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/12eH8UieE6tAIepaTCU9HOgdiYkEO2x4j/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-none muted" data-g="none" id="d2026-10-18">
+  <div class="when"><span class="dow">Sun</span><span class="dm">18 Oct</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Not recorded</span><span class="ev">TDS - Workshop</span></div>
+    
+    
+    <p>No recording, chat or transcript is attached to this calendar event.</p>
+    <div class="meta"><span>Source: Calendar</span></div>
+  </div>
+</article>
+<article class="s k-mix" data-g="teach" id="d2026-10-24">
+  <div class="when"><span class="dow">Sat</span><span class="dm">24 Oct</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching + Q&amp;A</span><span class="ev">TDS - Workshop</span></div>
+    <h3>Tool calling &amp; WebMCP</h3>
+    <ul class="chips"><li>Staggered deadlines discussion</li><li>How LLMs call tools</li><li>WebMCP in Chrome</li><li>API vs MCP</li><li>Agent solving Tangram via WebMCP</li></ul>
+    <p>The first ~40 minutes were student concerns: question-wise deadlines, the 10-check limit, model rate limits. The TA then explained how an LLM runs code through tool calling, introduced WebMCP (a site exposing tools to agents in Chrome), showed how to list a page&#x27;s tools from the console, and contrasted APIs with MCP. Demo: Codex driving Chrome used the TDS Tangram page&#x27;s WebMCP tools to solve it. Clarified that the exam portal does not expose WebMCP.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1WmnJF5Nit6G9JyaNTN0QR3Rf_bkvVZV9/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-none muted" data-g="none" id="d2026-10-25">
+  <div class="when"><span class="dow">Sun</span><span class="dm">25 Oct</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Not recorded</span><span class="ev">TDS - Workshop</span></div>
+    
+    
+    <p>No recording, chat or transcript is attached to this calendar event.</p>
+    <div class="meta"><span>Source: Calendar</span></div>
+  </div>
+</article>
+<article class="s k-none muted" data-g="none" id="d2026-10-31">
+  <div class="when"><span class="dow">Sat</span><span class="dm">31 Oct</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Not recorded</span><span class="ev">TDS - Workshop</span></div>
+    
+    
+    <p>No recording, chat or transcript is attached to this calendar event.</p>
+    <div class="meta"><span>Source: Calendar</span></div>
+  </div>
+</article>
+<article class="s k-none muted" data-g="none" id="d2026-11-01">
+  <div class="when"><span class="dow">Sun</span><span class="dm">1 Nov</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">No transcript</span><span class="ev">TDS - Workshop</span></div>
+    
+    
+    <p>A very short recording (under 1 MB) exists, but Drive has no transcript for it and there is no chat log, so its content is unknown.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1vh8KD8arXtPAZUzreJRPP2QYnuTSWH5Z/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Calendar</span></div>
+  </div>
+</article>
+<article class="s k-demo" data-g="teach" id="d2026-11-07">
+  <div class="when"><span class="dow">Sat</span><span class="dm">7 Nov</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Format demo</span><span class="ev">TDS - Workshop</span></div>
+    <h3>New session format + RAG preview</h3>
+    <ul class="chips"><li>TDS Helm learning app (work in progress)</li><li>RAG ingestion &amp; retrieval</li><li>Embeddings &amp; vector DBs</li><li>BM25 tasks</li><li>Deadline issues</li></ul>
+    <p>The TA presented a proposed new live-session format: a short concept overview, then self-paced hands-on tasks in an in-progress app (&quot;TDS Helm&quot;: an Electron app running Docker containers, with tasks beside Jupyter and VS Code). RAG was the sample topic: chunking, Gemini embeddings, vector databases, HNSW indexing, retrieval, and BM25 exercises. The TA said the app and notebooks were incomplete and asked for feedback. Students raised per-question deadlines and a GA3/GA4 JWT verification issue.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/14FP44G9Qu0yIgXkBlQORbO6LQdAhWcJI/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-qa" data-g="qa" id="d2026-11-14">
+  <div class="when"><span class="dow">Sat</span><span class="dm">14 Nov</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Q&amp;A / doubts</span><span class="ev">TDS - Workshop</span></div>
+    <h3>Doubt session before Quiz 1</h3>
+    <ul class="chips"><li>Grading &amp; bonus marks</li><li>Unpublished dates</li><li>ROE practice strategy</li><li>Skills for agents</li><li>GA4 invent-a-question bonus</li></ul>
+    <p>Doubt session only, as Quiz 1 was the next day. Explained how marks are compiled question by question, that weightages can be normalised, and that bonus questions count towards a separate 3–5 mark bonus. Said dates are deliberately not announced. ROE prep advice: solve the past two terms&#x27; ROEs with a strong model, write a reusable skill (prompt) from that, and test it on a cheaper model. Guidance on the GA4 &quot;invent an ROE question&quot; bonus. The next day&#x27;s session was cancelled.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1T0jehmqljFiD-MfnqberKvGfWZfnOcCj/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-none muted" data-g="none" id="d2026-11-15">
+  <div class="when"><span class="dow">Sun</span><span class="dm">15 Nov</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Cancelled</span><span class="ev">TDS - Workshop</span></div>
+    
+    
+    <p>Announced as cancelled in the 14 Nov session because of Quiz 1.</p>
+    <div class="meta"><span>Source: 14 Nov transcript</span></div>
+  </div>
+</article>
+<article class="s k-teach" data-g="teach" id="d2026-11-21">
+  <div class="when"><span class="dow">Sat</span><span class="dm">21 Nov</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching</span><span class="ev">TDS - Workshop</span></div>
+    <h3>ROE prep, CLI tools &amp; RAG</h3>
+    <ul class="chips"><li>Past ROE questions</li><li>Browser agent (Antigravity) demo</li><li>gh &amp; Vercel CLIs</li><li>Chunking &amp; embeddings</li><li>Hybrid search, multi-query, reranking</li></ul>
+    <p>Walked through past ROE questions that need human work (e.g. geolocating a photo) and recommended working in teams. Demoed a browser agent attempting a past ROE question. Showed agents working through logged-in CLIs (gh repo create, Vercel deploy). Then explained RAG: embeddings, chunking with overlap, cosine-similarity top-k, BM25 + dense hybrid ranking, multi-query expansion and reranking.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1oj5_v8OMyqwOkmNm1o1UEicIM2jv0dQE/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-teach" data-g="teach" id="d2026-11-22">
+  <div class="when"><span class="dow">Sun</span><span class="dm">22 Nov</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching</span><span class="ev">TDS - Workshop</span></div>
+    <h3>AI agents, harnesses &amp; skills</h3>
+    <ul class="chips"><li>What a harness is</li><li>Building skills (SKILL.md)</li><li>Tool-calling schema</li><li>Prompt / context / loop engineering</li><li>Agent security (lethal trifecta)</li></ul>
+    <p>Using Codex, explained what an agent harness provides (model, reasoning effort, context window, sessions, tools, MCP connectors). Built skills live (a racing-game skill and an RSS news skill) and inspected a built-in docs skill. Covered tool-calling JSON, prompt vs context vs loop engineering (e.g. a scheduled tracker for new GA questions), worker/verifier and multi-agent setups, memory, and agent security: private data plus external communication plus untrusted content.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1GPkUQbYdPFSoGcsOgv-y9cAVjqIv_L_y/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-teach" data-g="teach" id="d2026-11-28">
+  <div class="when"><span class="dow">Sat</span><span class="dm">28 Nov</span><span class="tm">8:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching</span><span class="ev">TDS - Workshop</span></div>
+    <h3>Solving ROE with coding agents</h3>
+    <ul class="chips"><li>Finding practice questions via page source</li><li>Codex / Claude Code / Antigravity</li><li>Context &amp; AGENTS.md</li><li>Token costs &amp; usage windows</li><li>Plan → build → iterate, sub-agents, SKILL.md</li></ul>
+    <p>Prep for the next day&#x27;s ROE. Showed how unpublished practice questions could be found in the exam portal&#x27;s JS. Compared coding agents (CLI, desktop and VS Code), context management, AGENTS.md, token pricing and 5-hour usage windows. Live run: a &quot;lead architect&quot; prompt that collects all questions, solves the easy ones first and spawns sub-agents, while you monitor usage and context. Ended by having the agent write a SKILL.md from its mistakes for reuse.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1NRE4GJlPJ01N0-IeVsA6nbRGreRIsFl0/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-mix" data-g="teach" id="d2026-11-29">
+  <div class="when"><span class="dow">Sun</span><span class="dm">29 Nov</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Teaching + Q&amp;A</span><span class="ev">TDS - Workshop</span></div>
+    <h3>ROE debrief + system-design questions</h3>
+    <ul class="chips"><li>ROE timing &amp; submission clarifications</li><li>Advice: Project 2 and GAs</li><li>Dataset versioning &amp; provenance</li><li>CI security for forked PRs</li><li>Schema validation, job state, CORS</li></ul>
+    <p>Debrief after the ROE that day: students raised the maze-section timing, mock vs real submission, and running out of tokens. TAs advised focusing on Project 2 and the upcoming GAs. The TA then talked through scenario-style questions on reliability and system design: failure rates, immutable dataset versions, no secrets or write access for tests on forked PRs, validating LLM output against a schema, keeping job state across restarts, and CORS.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/1osvRxOLcG64ycELRJmG3wUoHLxr82BUi/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+<article class="s k-qa" data-g="qa" id="d2026-12-06">
+  <div class="when"><span class="dow">Sun</span><span class="dm">6 Dec</span><span class="tm">6:00 PM</span></div>
+  <div class="body">
+    <div class="top"><span class="badge">Q&amp;A / doubts</span><span class="ev">TDS - Workshop</span></div>
+    <h3>Q&amp;A + week 7–8 preview</h3>
+    <ul class="chips"><li>GA6/GA7 &amp; Project 2 timing</li><li>Exam format &amp; centre issues</li><li>Discourse bot</li><li>Upcoming: microVMs, Cloudflare Workers, AWS, security</li></ul>
+    <p>No new teaching, by design. Covered GA6/GA7 release timing and Project 2, the possibility of typed/subjective exam questions, and student complaints about exam-centre equipment. A student explained how they solved the P2 participation question using Google Meet participant logs. The TA described the course&#x27;s Discourse bot and previewed week 7–8 content: Docker microVMs for agent sandboxes, Cloudflare Workers and MCP deployment, AWS VMs/Lambda, and security.</p>
+    <div class="meta"><a href="https://drive.google.com/file/d/11uZtG028Uw5QP1K2rjtP16_MmewyzZYz/view" target="_blank" rel="noopener">▶ Recording</a><span>Source: Meet transcript in Drive</span></div>
+  </div>
+</article>
+  </div>
+
+  <details>
+    <summary>How this was put together</summary>
+    <p>Sessions are the weekend "TDS - Workshop" events (and the Saturday "Boot camp 3") from 10 Oct to 6 Dec 2026. Each summary is based only on that session's auto-generated Google Meet transcript, so it sticks to what was clearly said. Sessions with no recording are marked "Not recorded". 15 Nov is marked cancelled because the 14 Nov session announced it. Weekday sessions are not included. Recording links need Drive access.</p>
+  </details>
+</main>
+<script>
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(b=>b.addEventListener('click',()=>{
+  btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('#list .s').forEach(s=>s.hidden=!(b.dataset.f==='all'||s.dataset.g===b.dataset.f));
+}));
+document.querySelectorAll('.tl a').forEach(a=>a.addEventListener('click',()=>{btns[0].click();}));
+</script>
+</body>
+</html>

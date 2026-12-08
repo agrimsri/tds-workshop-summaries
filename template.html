@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TDS Weekend Workshops — Session Summaries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1116;--panel:#161b22;--line:#2a313c;--fg:#e6e8eb;--mut:#9aa4b2;
+--teach:#5b8def;--mix:#9b7bea;--demo:#e8a33d;--qa:#3fb68b;--none:#59616d}
+@media (prefers-color-scheme: light){:root{--bg:#f7f6f2;--panel:#fff;--line:#e3e0d8;--fg:#1d2026;--mut:#5f6672;--none:#a3a9b2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:56px 22px 80px}
+.eyebrow{color:var(--mut);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,6vw,56px);line-height:1.05;margin:10px 0 16px}
+.lede{font-size:19px;color:var(--mut);max-width:44em;margin:0}
+.lede b{color:var(--fg)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:36px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1}
+.stat .l{color:var(--mut);font-size:13px;margin-top:8px}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;margin:48px 0 14px}
+.tl{display:flex;flex-wrap:wrap;gap:8px}
+.dot{flex:1 1 54px;min-width:54px;padding:8px 10px;border-radius:10px;color:#fff;text-decoration:none;font-size:12px;line-height:1.3;transition:transform .15s}
+.dot b{display:block;opacity:.8;font-weight:500}
+.dot:hover{transform:translateY(-2px)}
+.dot.k-none{background:transparent;color:var(--mut);border:1px dashed var(--none)}
+.k-teach{--k:var(--teach)}.k-mix{--k:var(--mix)}.k-demo{--k:var(--demo)}.k-qa{--k:var(--qa)}.k-none{--k:var(--none)}
+.dot:not(.k-none){background:var(--k)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;color:var(--mut);font-size:13px;margin-top:12px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--k);margin-right:6px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filters button{font:inherit;font-size:14px;background:var(--panel);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
+.filters button[aria-pressed=true]{color:var(--fg);border-color:var(--fg)}
+.s{display:grid;grid-template-columns:92px 1fr;gap:22px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--k);border-radius:14px;padding:22px 24px;margin-bottom:14px;scroll-margin-top:20px}
+.s.muted{opacity:.62}
+.when{display:flex;flex-direction:column}
+.dow{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.dm{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.1}
+.tm{color:var(--mut);font-size:13px;margin-top:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.badge{background:var(--k);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+.k-none .badge{background:transparent;color:var(--mut);border:1px dashed var(--none)}
+.ev{color:var(--mut);font-size:13px}
+.s h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;margin:10px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 12px}
+.chips li{font-size:12.5px;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:2px 10px}
+.s p{margin:8px 0 12px}
+.meta{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--mut)}
+.meta a{color:var(--k);text-decoration:none;font-weight:600}
+.meta a:hover{text-decoration:underline}
+details{margin-top:48px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+summary{cursor:pointer;color:var(--fg)}
+@media (max-width:600px){.s{grid-template-columns:1fr;gap:8px}.when{flex-direction:row;gap:10px;align-items:baseline}}
+@media (prefers-reduced-motion:reduce){.dot{transition:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Tools in Data Science · Weekend Workshops</div>
+  <h1>What each session covered</h1>
+  <p class="lede">Saturday 8 PM and Sunday 6 PM sessions from 10 Oct to 6 Dec 2026, summarised from the Google Meet transcripts. Of <b>{{N}}</b> sessions on the calendar, <b>{{NT}}</b> covered new material, <b>{{NQ}}</b> were Q&amp;A or doubt sessions, and <b>{{NN}}</b> have no transcript.</p>
+
+  <section class="stats" aria-label="Summary figures">
+    <div class="stat"><div class="v">{{N}}</div><div class="l">Sessions on calendar</div></div>
+    <div class="stat"><div class="v">{{NX}}</div><div class="l">With a transcript</div></div>
+    <div class="stat"><div class="v">{{NT}}</div><div class="l">Covered new material</div></div>
+    <div class="stat"><div class="v">{{NQ}}</div><div class="l">Q&amp;A / doubts only</div></div>
+  </section>
+
+  <h2>Timeline</h2>
+  <nav class="tl" aria-label="Jump to a session">{{DOTS}}</nav>
+  <div class="legend"><span class="k-teach">Teaching</span><span class="k-mix">Teaching + Q&amp;A</span><span class="k-demo">Format demo</span><span class="k-qa">Q&amp;A / doubts</span><span class="k-none">No transcript</span></div>
+
+  <h2>Session summaries</h2>
+  <div class="filters" role="group" aria-label="Filter sessions">
+    <button data-f="all" aria-pressed="true">All</button>
+    <button data-f="teach" aria-pressed="false">New material</button>
+    <button data-f="qa" aria-pressed="false">Q&amp;A / doubts</button>
+    <button data-f="none" aria-pressed="false">No transcript</button>
+  </div>
+  <div id="list">
+{{CARDS}}
+  </div>
+
+  <details>
+    <summary>How this was put together</summary>
+    <p>Sessions are the weekend "TDS - Workshop" events (and the Saturday "Boot camp 3") from 10 Oct to 6 Dec 2026. Each summary is based only on that session's auto-generated Google Meet transcript, so it sticks to what was clearly said. Sessions with no recording are marked "Not recorded". 15 Nov is marked cancelled because the 14 Nov session announced it. Weekday sessions are not included. Recording links need Drive access.</p>
+  </details>
+</main>
+<script>
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(b=>b.addEventListener('click',()=>{
+  btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('#list .s').forEach(s=>s.hidden=!(b.dataset.f==='all'||s.dataset.g===b.dataset.f));
+}));
+document.querySelectorAll('.tl a').forEach(a=>a.addEventListener('click',()=>{btns[0].click();}));
+</script>
+</body>
+</html>
