@@ -45,9 +45,9 @@ h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;margin:48px
 .k-none .badge{background:transparent;color:var(--mut);border:1px dashed var(--none)}
 .ev{color:var(--mut);font-size:13px}
 .s h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;margin:10px 0 8px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 12px}
-.chips li{font-size:12.5px;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:2px 10px}
-.s p{margin:8px 0 12px}
+.pts{margin:4px 0 14px;padding-left:1.1em}
+.pts li{margin:4px 0}
+.pts li::marker{color:var(--k)}
 .meta{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--mut)}
 .meta a{color:var(--k);text-decoration:none;font-weight:600}
 .meta a:hover{text-decoration:underline}
@@ -62,25 +62,23 @@ html{scroll-behavior:smooth}
 <main class="wrap">
   <div class="eyebrow">Tools in Data Science · Weekend Workshops</div>
   <h1>What each session covered</h1>
-  <p class="lede">Saturday 8 PM and Sunday 6 PM sessions from 10 Oct to 6 Dec 2026, summarised from the Google Meet transcripts. Of <b>{{N}}</b> sessions on the calendar, <b>{{NT}}</b> covered new material, <b>{{NQ}}</b> were Q&amp;A or doubt sessions, and <b>{{NN}}</b> have no transcript.</p>
+  <p class="lede">Saturday 8 PM and Sunday 6 PM sessions from 10 Oct to 6 Dec 2026, summarised from the Google Meet transcripts. <b>{{N}}</b> recorded sessions: <b>{{NT}}</b> covered new material and <b>{{NQ}}</b> were Q&amp;A / doubt sessions.</p>
 
   <section class="stats" aria-label="Summary figures">
-    <div class="stat"><div class="v">{{N}}</div><div class="l">Sessions on calendar</div></div>
-    <div class="stat"><div class="v">{{NX}}</div><div class="l">With a transcript</div></div>
+    <div class="stat"><div class="v">{{N}}</div><div class="l">Recorded sessions</div></div>
     <div class="stat"><div class="v">{{NT}}</div><div class="l">Covered new material</div></div>
     <div class="stat"><div class="v">{{NQ}}</div><div class="l">Q&amp;A / doubts only</div></div>
   </section>
 
   <h2>Timeline</h2>
   <nav class="tl" aria-label="Jump to a session">{{DOTS}}</nav>
-  <div class="legend"><span class="k-teach">Teaching</span><span class="k-mix">Teaching + Q&amp;A</span><span class="k-demo">Format demo</span><span class="k-qa">Q&amp;A / doubts</span><span class="k-none">No transcript</span></div>
+  <div class="legend"><span class="k-teach">Teaching</span><span class="k-mix">Teaching + Q&amp;A</span><span class="k-demo">Format demo</span><span class="k-qa">Q&amp;A / doubts</span></div>
 
   <h2>Session summaries</h2>
   <div class="filters" role="group" aria-label="Filter sessions">
     <button data-f="all" aria-pressed="true">All</button>
     <button data-f="teach" aria-pressed="false">New material</button>
     <button data-f="qa" aria-pressed="false">Q&amp;A / doubts</button>
-    <button data-f="none" aria-pressed="false">No transcript</button>
   </div>
   <div id="list">
 {{CARDS}}
@@ -88,7 +86,7 @@ html{scroll-behavior:smooth}
 
   <details>
     <summary>How this was put together</summary>
-    <p>Sessions are the weekend "TDS - Workshop" events (and the Saturday "Boot camp 3") from 10 Oct to 6 Dec 2026. Each summary is based only on that session's auto-generated Google Meet transcript, so it sticks to what was clearly said. Sessions with no recording are marked "Not recorded". 15 Nov is marked cancelled because the 14 Nov session announced it. Weekday sessions are not included. Recording links need Drive access.</p>
+    <p>Sessions are the weekend "TDS - Workshop" events (and the Saturday "Boot camp 3") from 10 Oct to 6 Dec 2026. Each summary is based only on that session's auto-generated Google Meet transcript, so it sticks to what was clearly said. Only sessions with a recording are listed. 11, 18, 25 and 31 Oct have no recording in Drive or on the TDS YouTube channel, 15 Nov was cancelled, and the 1 Nov recording is 27 seconds long, so those are left out. Weekday sessions are not included. Recording links need Drive access.</p>
   </details>
 </main>
 <script>
